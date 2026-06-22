@@ -1,0 +1,92 @@
+@font-face {
+    font-family: Jersey-Regular-10;
+    src: url(../fonts/Jersey10-Regular.ttf);
+}
+
+body {
+    margin: 0;
+    font-family: Jersey-Regular-10;
+    font-size: 18px;
+    background-image: url(../images/header.jpg);
+    background-repeat: round;
+    user-select: none;
+}
+
+header {
+    background-color: #222222;
+    color: #fff;
+    padding: 10px;
+    text-align: center;
+}
+
+.subtitle {
+    font-size: 44px;
+}
+
+main {
+    background: #2A7B9B;
+    background: linear-gradient(0deg, rgba(42, 123, 155, 0) 0%, rgba(0, 0, 0, 1) 100%);
+    padding: 20px;
+}
+
+.game-explanation {
+    background-color: #fff;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.3);
+    margin: auto;
+    margin-bottom: 38px;
+    max-width: 800px;
+    padding: 20px;
+    padding-bottom: 20px;
+}
+
+.game-question {
+    font-size: 34px;
+    text-align: center;
+    text-decoration: underline;
+}
+
+.fnap-wrapper {
+    align-items: stretch;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    justify-content: center;
+}
+
+.gamejolt-button {
+    background-color: #ccff00;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.2);
+    font-size: 20px;
+    margin: auto;
+    margin: 10px;
+    padding: 15px;
+    transition: 0.2s;
+    text-align: center;
+}
+
+.gamejolt-button:hover {
+    background-color: #32d6ff;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.6);
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+a {
+    color: #000000;
+    text-decoration: none;
+}
+
+.gamejolt-icon:hover {
+    color: #ccff00
+}
+
+footer {
+    background-color: #222222;
+    bottom: 0;
+    color: #8400ff;
+    padding: 10px;
+    position: fixed;
+    text-align: center;
+    width: 100%;
+}
